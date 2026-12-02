@@ -1,0 +1,9 @@
+project: savantenvs/STL
+target: mbrtowc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mbrtowc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_mbrtowc
+    libfuzzer: true
+    timeout: 5

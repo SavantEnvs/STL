@@ -1,0 +1,9 @@
+project: savantenvs/STL
+target: vector-algorithms
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vector-algorithms/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_vector_algorithms
+    libfuzzer: true
+    timeout: 5

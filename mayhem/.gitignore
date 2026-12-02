@@ -1,0 +1,3 @@
+# build.sh outputs (objects, fuzz binaries, self-test) — removed by `git clean -ffdX`
+/build/
+/out/
